@@ -1,0 +1,173 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+}
+
+.fundo{
+    background:#0d0d0d;
+    text-align:center;
+    font-size:2em;
+    color:#b026ff;
+    padding:5px;
+
+    text-shadow:
+    0 0 5px #b026ff,
+    0 0 10px #b026ff,
+    0 0 20px #7a00ff,
+    0 0 40px #7a00ff;
+}
+
+.menu{
+    width:100%;
+    margin:0 auto;
+    background-color:#14001f;
+    padding:20px;
+
+    border-top:1px solid #7a00ff;
+    border-bottom:1px solid #7a00ff;
+
+    box-shadow:
+    0 0 10px rgba(122,0,255,0.5),
+    0 0 20px rgba(122,0,255,0.3);
+}
+
+li{
+    display:inline;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+    padding:20px 40px;
+    transition:0.3s;
+    border-radius:10px;
+}
+
+a:hover{
+    background:#7a00ff;
+
+    box-shadow:
+    0 0 10px #7a00ff,
+    0 0 20px #7a00ff,
+    0 0 40px #7a00ff;
+
+    text-shadow:
+    0 0 5px white;
+}
+
+/* CARDS */
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    padding:40px;
+}
+
+.card{
+
+    width:250px;
+    height:350px;
+
+    background:#111;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    color:white;
+}
+
+.card img{
+
+    width:100%;
+    height:200px;
+
+    object-fit:contain;
+}
+
+/* VER MAIS */
+
+.vermais{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:10px 20px;
+}
+
+.vermais:hover{
+
+    background:#14001f;
+
+    color:#fff;
+
+    border-radius:5px;
+
+    box-shadow:
+    0 0 5px #b026ff,
+    0 0 25px #b026ff,
+    0 0 50px #b026ff,
+    0 0 100px #b026ff;
+}  
+.footer{
+
+    background:#0d0d0d;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:50px;
+
+    color:#b026ff;
+
+    border-top:1px solid #7a00ff;
+
+    text-shadow:
+    0 0 5px #b026ff,
+    0 0 10px #7a00ff;
+}
+@media (max-width: 768px){
+
+    .menu{
+        text-align:center;
+    }
+
+    li{
+        display:block;
+        margin:10px 0;
+    }
+
+    a{
+        display:block;
+        padding:15px;
+    }
+
+    .fundo{
+        font-size:1.5em;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+}
