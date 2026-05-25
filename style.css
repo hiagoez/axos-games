@@ -150,10 +150,6 @@ a:hover{
         padding:0px;
         margin-left: 0px;
     }
-    .menu{
-        display: none;
-    }
-
     li{
         display:block;
         
@@ -165,7 +161,13 @@ a:hover{
         padding:15px;
         color: #7a00ff;
     }
-
+    a:hover{
+    background:none;
+    box-shadow:none;
+    }
+    .menu{
+        display: none;
+    }
      .topo{
         display:flex;
         flex-direction:column;
