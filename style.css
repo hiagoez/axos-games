@@ -8,12 +8,13 @@ body{
     background:#050505;
 }
 
-.fundo{
+.topo{
     background:#0d0d0d;
     text-align:center;
     font-size:2em;
     color:#b026ff;
     padding:5px;
+    border-bottom:1px solid #7a00ff;
 
     text-shadow:
     0 0 5px #b026ff,
@@ -27,10 +28,8 @@ body{
     margin:0 auto;
     background-color:#14001f;
     padding:20px;
-
     border-top:1px solid #7a00ff;
     border-bottom:1px solid #7a00ff;
-
     box-shadow:
     0 0 10px rgba(122,0,255,0.5),
     0 0 20px rgba(122,0,255,0.3);
@@ -45,7 +44,6 @@ a{
     text-decoration:none;
     padding:20px 40px;
     transition:0.3s;
-    border-radius:10px;
 }
 
 a:hover{
@@ -59,9 +57,6 @@ a:hover{
     text-shadow:
     0 0 5px white;
 }
-
-/* CARDS */
-
 .cards{
 
     display:flex;
@@ -98,9 +93,6 @@ a:hover{
 
     object-fit:contain;
 }
-
-/* VER MAIS */
-
 .vermais{
 
     display:inline-block;
@@ -110,20 +102,24 @@ a:hover{
     padding:10px 20px;
 }
 
-.vermais:hover{
+.vermais{
+    text-decoration: none;
 
-    background:#14001f;
+    background:#7a00ff;;
 
     color:#fff;
 
     border-radius:5px;
 
-    box-shadow:
+}
+.vermais:hover{
+ box-shadow:
     0 0 5px #b026ff,
     0 0 25px #b026ff,
     0 0 50px #b026ff,
     0 0 100px #b026ff;
 }  
+
 .footer{
 
     background:#0d0d0d;
@@ -142,27 +138,43 @@ a:hover{
     0 0 5px #b026ff,
     0 0 10px #7a00ff;
 }
-@media (max-width: 768px){
+.menu2{
+    display: none;
+}
+@media (max-width: 997px){
 
+    .menu2{
+        display: block;
+        text-align:left;
+        width:0;
+        padding:0px;
+        margin-left: 0px;
+    }
     .menu{
-        text-align:center;
+        display: none;
     }
 
     li{
         display:block;
-        margin:10px 0;
+        
     }
 
     a{
+        text-decoration:underline;
         display:block;
         padding:15px;
+        color: #7a00ff;
     }
 
-    .fundo{
+     .topo{
+        display:flex;
+        flex-direction:column;
+        align-self:flex-start;
         font-size:1.5em;
-    }
-
+        
+     }
     .cards{
+        border-top:1px solid #7a00ff;
         flex-direction:column;
         align-items:center;
     }
